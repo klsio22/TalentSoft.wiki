@@ -1,4 +1,4 @@
-# 1. Tema e Descrição do Sistema
+### 1. Tema e Descrição do Sistema
 
 ### **O tema do Sistema:**
 
@@ -8,6 +8,10 @@
 
 **Justificativa**: O Talentsoft facilitará o gerenciamento de dados de funcionários, eliminando a necessidade de planilhas ou documentos físicos. O sistema será simples e intuitivo, atendendo às principais demandas de pequenas empresas que precisam controlar os dados dos colaboradores de maneira eficiente e organizada.
 
+
+### **2. Descrição do Sistema**
+
+O **Talentsoft** tem como foco o **Cadastro de Funcionários**, a geração de **Relatórios Simples** dos dados cadastrados e a **Gestão de Projetos** para melhor controle das atividades dos colaboradores.
 
 ### **Funcionalidades:**
 
@@ -26,3 +30,67 @@
 ### **Funcionalidade básica para a primeira entrega:**
 
 - Tela de cadastro de funcionários, cadastro de projetos e um relatório simples mostrando os dados dos funcionários e dos projetos.
+
+### **3. Impacto Esperado**
+
+O sistema vai **facilitar o cadastro, controle dos funcionários e gerenciamento de projetos** da empresa, com um ganho de eficiência ao centralizar essas informações em um único sistema. Além disso, a empresa poderá consultar os relatórios de forma fácil e rápida, economizando tempo e evitando erros que ocorrem no controle manual de colaboradores e projetos.
+
+### **Impacto para a Organização:**
+
+- Melhoria no controle e organização de dados dos colaboradores.
+- Redução de erros manuais em planilhas.
+- Aumento da transparência e facilidade no gerenciamento de funcionários e seus respectivos projetos.
+
+---
+
+### **4. Materiais e Métodos:**
+
+### **Tecnologias Utilizadas:**
+
+1. Docker & Docker Compose:
+    - O sistema será configurado para rodar em containers, garantindo que não haja necessidade de instalação de ferramentas adicionais. O Docker Compose será usado para orquestrar os serviços (PHP + MySQL).
+2. PHP (Orientado a Objetos): 
+    - A aplicação será desenvolvida em PHP, seguindo o padrão MVC (Model-View-Controller) e utilizando o mini-framework construído em sala de aula.
+3. GitHub para Versionamento:
+    - O repositório no GitHub será utilizado para versionamento e colaboração, com Pull Requests (PRs) para adicionar novas funcionalidades e corrigir bugs.
+4. GitHub Projects:
+    - O gerenciamento do projeto será feito no GitHub Projects, garantindo a organização das tarefas e seu acompanhamento. Cada tarefa será descrita de forma clara, com prazos e responsáveis definidos.
+5. PHPUnit:
+    - Para garantir a qualidade do código, serão implementados testes automatizados com PHPUnit, verificando a funcionalidade de cada parte do sistema.
+
+### **3. Impacto Esperado**
+
+O sistema vai **facilitar o cadastro, controle dos funcionários e gerenciamento de projetos** da empresa, com um ganho de eficiência ao centralizar essas informações em um único sistema. Além disso, a empresa poderá consultar os relatórios de forma fácil e rápida, economizando tempo e evitando erros que ocorrem no controle manual de colaboradores e projetos.
+
+### **Impacto para a Organização:**
+
+- Melhoria no controle e organização de dados dos colaboradores.
+- Redução de erros manuais em planilhas.
+- Aumento da transparência e facilidade no gerenciamento de funcionários e seus respectivos projetos.
+
+---
+
+### **4. Materiais e Métodos:**
+
+### **Tecnologias Utilizadas:**
+
+1. Docker & Docker Compose:
+    - O sistema será configurado para rodar em containers, garantindo que não haja necessidade de instalação de ferramentas adicionais. O Docker Compose será usado para orquestrar os serviços (PHP + MySQL).
+2. PHP (Orientado a Objetos): 
+    - A aplicação será desenvolvida em PHP, seguindo o padrão MVC (Model-View-Controller) e utilizando o mini-framework construído em sala de aula.
+3. GitHub para Versionamento:
+    - O repositório no GitHub será utilizado para versionamento e colaboração, com Pull Requests (PRs) para adicionar novas funcionalidades e corrigir bugs.
+4. GitHub Projects:
+    - O gerenciamento do projeto será feito no GitHub Projects, garantindo a organização das tarefas e seu acompanhamento. Cada tarefa será descrita de forma clara, com prazos e responsáveis definidos.
+5. PHPUnit:
+    - Para garantir a qualidade do código, serão implementados testes automatizados com PHPUnit, verificando a funcionalidade de cada parte do sistema.
+
+---
+
+## **5. Requisitos de Entrega:**
+
+### **Repositório GitHub:**
+
+https://github.com/klsio22/TalentSoft
+
+
