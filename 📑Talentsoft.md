@@ -93,8 +93,7 @@ O sistema vai **facilitar o cadastro, controle dos funcionários e gerenciamento
 
 https://github.com/klsio22/TalentSoft
 
-### Vídeo explicativo:
+### Vídeo descritivo:
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/Ypd7Lvd17iY" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
-
+[![image](https://github.com/user-attachments/assets/ab361a5e-60b2-4add-a49b-38e47ce546ae)](https://www.youtube.com/watch?v=Ypd7Lvd17iY)
 
