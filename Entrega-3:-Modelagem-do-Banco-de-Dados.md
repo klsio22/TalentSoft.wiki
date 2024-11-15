@@ -2,6 +2,8 @@
 
 ![TalentSoft-03](https://github.com/user-attachments/assets/f8bd4d6c-40d9-44d6-bd0d-db28da867e51)
 
+https://dbdiagram.io/d/TalentSoft-6735495be9daa85aca619c5d
+
 ### Tabelas e Suas Estruturas
 
 1. **Employees**: 
