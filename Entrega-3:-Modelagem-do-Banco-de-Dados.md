@@ -1,6 +1,6 @@
 ## Modelo de Dados
 
-![TalentSoft-03](https://github.com/user-attachments/assets/f8bd4d6c-40d9-44d6-bd0d-db28da867e51)
+![TalentSoft-04](https://github.com/user-attachments/assets/529b5598-6234-48a0-9d3c-daf8547fd4e2)
 
 https://dbdiagram.io/d/TalentSoft-6735495be9daa85aca619c5d
 
