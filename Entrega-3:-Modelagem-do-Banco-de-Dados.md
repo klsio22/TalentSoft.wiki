@@ -70,7 +70,7 @@ Agora, vamos ver como esses relacionamentos se traduziriam em um diagrama de ati
 2. **Preenchimento de Dados**:
 
    - O sistema exibe um formulário para o RH preencher todas as informações necessárias sobre o colaborador, incluindo:
-     - Dados pessoais: `name`, `cpf`, `birth_date`, `email`, `phone`, `mobile`, `marital_status`, `nationality`.
+     - Dados pessoais: `name`, `cpf`, `birth_date`, `email`, `phone`, `marital_status`, `nationality`.
      - Dados de trabalho: `role`, `salary`, `admission_date`, `status` (definido como "Ativo" por padrão).
      - Endereço: `address_street`, `address_number`, `address_complement`, `address_neighborhood`, `address_city`, `address_state`, `address_zipcode`.
      - Observações adicionais, se houver.
