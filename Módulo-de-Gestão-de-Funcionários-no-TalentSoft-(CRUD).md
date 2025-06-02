@@ -1,9 +1,24 @@
 # Módulo de Gestão de Funcionários no TalentSoft
 
-## Apresentação da Funcionalidade
-O módulo de **Gestão de Funcionários** é um componente essencial do sistema **TalentSoft**, projetado para gerenciar de forma eficiente o ciclo de vida completo dos colaboradores na organização. Ele permite que administradores e profissionais de RH realizem operações CRUD (Create, Read, Update, Delete) relacionadas ao cadastro e gerenciamento de funcionários.
+## Informações da Entrega
 
-A gestão centralizada de funcionários facilita processos administrativos, garante a integridade dos dados e fornece informações atualizadas para tomadas de decisão. A implementação inclui validações robustas e uma interface amigável.
+### Descrição Geral
+O módulo de **Gestão de Funcionários** implementa operações CRUD (Create, Read, Update, Delete) completas para gerenciar funcionários no sistema **TalentSoft**. A funcionalidade foi desenvolvida seguindo o padrão MVC, com rotas RESTful e validações robustas para garantir a integridade dos dados.
+
+### Link para PR
+[PR #42 - Implementação do Módulo de Gestão de Funcionários](https://github.com/klsio22/TalentSoft/tree/feature/new-crud-system)
+
+### Populate de Dados de Acesso
+Para rodar o populate, basta seguir o modelo do `README` atual da aplicação. O repositório pode ser acessado no seguinte link:
+- **Repositório**: [TalentSoft - Feature New CRUD System](https://github.com/klsio22/TalentSoft/tree/feature/new-crud-system)
+
+---
+
+## Apresentação da Funcionalidade
+
+O módulo de **Gestão de Funcionários** é um componente essencial do sistema **TalentSoft**, projetado para gerenciar de forma eficiente o ciclo de vida completo dos colaboradores na organização. Ele permite que administradores e profissionais de RH realizem todas as operações necessárias relacionadas ao cadastro e gerenciamento de funcionários.
+
+A gestão centralizada de funcionários facilita processos administrativos, garante a integridade dos dados e fornece informações atualizadas para tomadas de decisão. A implementação inclui validações abrangentes e uma interface amigável.
 
 ---
 
@@ -11,7 +26,8 @@ A gestão centralizada de funcionários facilita processos administrativos, gara
 
 ### Operações CRUD
 O módulo suporta todas as operações CRUD necessárias:
-- **Cadastro**: Criação de novos registros de funcionários com validações abrangentes.
+
+- **Cadastro**: Criação de novos registros de funcionários com validações rigorosas.
 - **Leitura**: Listagem e visualização detalhada de funcionários cadastrados.
 - **Atualização**: Edição de informações existentes com validações específicas.
 - **Exclusão**: Remoção segura de registros, preservando a integridade do banco de dados.
@@ -25,7 +41,7 @@ O módulo suporta todas as operações CRUD necessárias:
 2. Preencha os campos obrigatórios com dados válidos.
 3. Envie o formulário.
 4. O sistema registra o novo funcionário e exibe a mensagem:  
-   **"Funcionário cadastrado com sucesso!"**  
+   **"Funcionário cadastrado com sucesso!"**
 5. Redireciona para a lista de funcionários.
 
 > **Nota**: Se os campos obrigatórios não forem preenchidos ou os dados forem inválidos, o sistema exibirá mensagens de erro específicas próximas aos campos correspondentes.
@@ -37,7 +53,7 @@ O módulo suporta todas as operações CRUD necessárias:
 2. Altere os campos desejados com dados válidos.
 3. Envie o formulário.
 4. O sistema atualiza os dados e exibe a mensagem:  
-   **"Funcionário atualizado com sucesso!"**  
+   **"Funcionário atualizado com sucesso!"**
 5. Redireciona para a página de detalhes do funcionário.
 
 ---
@@ -62,6 +78,7 @@ O módulo suporta todas as operações CRUD necessárias:
 ---
 
 ## Rotas RESTful
+
 As rotas do módulo seguem o padrão RESTful, garantindo uma API intuitiva e consistente:
 
 | Método HTTP | Rota                     | Descrição                              |
@@ -77,6 +94,7 @@ As rotas do módulo seguem o padrão RESTful, garantindo uma API intuitiva e con
 ---
 
 ## Estrutura do Banco de Dados
+
 O módulo utiliza duas tabelas principais:
 
 ### Tabela `Employees`
@@ -97,5 +115,3 @@ Armazena as credenciais de acesso:
 - `employee_id`: Referência ao funcionário (FK para Employees).
 - `password_hash`: Hash da senha.
 - `last_updated`: Data da última atualização da senha.
-
----
