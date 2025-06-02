@@ -1,4 +1,4 @@
-# Módulo de Gestão de Funcionários no TalentSoft (CRUD)
+# Módulo de Gestão de Funcionários no TalentSoft
 
 ## Apresentação da Funcionalidade
 O módulo de **Gestão de Funcionários** é um componente essencial do sistema **TalentSoft**, projetado para gerenciar de forma eficiente o ciclo de vida completo dos colaboradores na organização. Ele permite que administradores e profissionais de RH realizem operações CRUD (Create, Read, Update, Delete) relacionadas ao cadastro e gerenciamento de funcionários.
