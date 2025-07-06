@@ -2,7 +2,7 @@
 
 ## 🧾 Sobre o Projeto
 
-**TalentSoft** é um sistema de RH projetado para auxiliar empresas de pequeno e médio porte no gerenciamento de colaboradores e projetos de maneira simples e eficiente. O objetivo principal é centralizar as informações dos funcionários, facilitando o cadastro, a gestão e a análise de dados.
+**TalentSoft** é um sistema de RH projetado para auxiliar empresas de pequeno e médio porte no gerenciamento de colaboradores e projetos de maneira simples e eficiente. O objetivo principal é centralizar as informações dos funcionários, facilitando o cadastro, a gestão.
 
 1. [**Sobre o TalentSoft**](https://github.com/klsio22/TalentSoft/wiki/1.Talentsoft)  
    - Visão geral do sistema, problema identificado e justificativa.
