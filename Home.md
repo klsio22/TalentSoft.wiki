@@ -25,5 +25,5 @@
 7. [**Imagens de Perfil**](https://github.com/klsio22/TalentSoft/wiki/7.-Imagens-de-Perfil)  
    - Implementação do upload e exibição de avatares dos usuários.
 
-8. AJAX
+8. [**AJAX**](https://github.com/klsio22/TalentSoft/wiki/8.-Ajax)
    - Implementação utilizada para atualizações de dinâmicas na interface do usuário, sem a necessidade de recarregar a página inteira para buscar dados, melhorando a performance e a usabilidade do sistema 
