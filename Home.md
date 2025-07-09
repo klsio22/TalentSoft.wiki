@@ -16,7 +16,7 @@
 4. [**Autenticação de Usuários**](https://github.com/klsio22/TalentSoft/wiki/4.-Autentica%C3%A7%C3%A3o-de-usu%C3%A1rios%E2%80%AC)  
    - Funcionalidades de login, permissões e controle de acesso.
 
-5. [**Módulo de Gestão (CRUD)**](https://github.com/klsio22/TalentSoft/wiki/5.-M%C3%B3dulo-de-Gest%C3%A3o-TalentSoft-(CRUD))  
+5. [**5. Módulo de Gestão TalentSoft (CRUD)**](https://github.com/klsio22/TalentSoft/wiki/5.-M%C3%B3dulo-de-Gest%C3%A3o-TalentSoft-(CRUD))  
    - Cadastro, edição, listagem e remoção de funcionários.
 
 6. [**Gerenciamento de Relacionamentos no TalentSoft**](https://github.com/klsio22/TalentSoft/wiki/6.-Gerenciamento-de-Relacionamentos-no-TalentSoft)  
